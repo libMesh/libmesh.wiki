@@ -9,3 +9,7 @@ There are a few "boilerplate" steps required when adding a new example.
 ```
 PATH=`pwd`/contrib/autotools/bin:$PATH ./bootstrap
 ```
+1. Check in the bootstrap changes:
+```
+git commit -am"Ran boostrap for the new example."
+```
