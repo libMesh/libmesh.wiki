@@ -9,6 +9,7 @@ There are a few "boilerplate" steps required when adding a new example.
 ```
 PATH=`pwd`/contrib/autotools/bin:$PATH ./bootstrap
 ```
+Note that the reason for using `` `pwd` `` instead of the simpler `.` is that `PATH` might not work correctly with relative paths on it.
 - Check in the bootstrap changes:
 ```
 git commit -am"Ran boostrap for the new example."
