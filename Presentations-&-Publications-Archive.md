@@ -36,7 +36,8 @@ git clone git@github.com:libMesh/libMesh.github.io.git
 
 - Run script which generates html.
 ```
-cd $LIBMESH_ROOT/doc/citations && ./create_website.sh
+cd $LIBMESH_ROOT/doc/citations
+./create_website.sh
 ```
 
 - Commit publications.html in the main libmesh repo.
