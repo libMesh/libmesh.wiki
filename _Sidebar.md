@@ -6,3 +6,4 @@
 - [[Specific Configurations|System-Specific-Notes]]
 - [[Adding a new libmesh example|Adding-a-new-example]]
 - [[Create a new libmesh release|How-to-create-a-libmesh-release-on-GitHub]]
+- [[Release history|https://github.com/libMesh/libmesh/wiki/libMesh-release-history]]
