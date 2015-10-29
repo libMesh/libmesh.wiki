@@ -9,5 +9,12 @@
 | 0.8.0         | November 16, 2012      |
 | 0.7.3         | September 6, 2012      |
 | 0.7.2         | November 10,  2011     |
+| 0.7.1         | April 22, 2011         |
+| 0.7.0         | February, 3 2011       |
+| 0.6.4         | October 29, 2010       |
+| 0.6.3         | August 18, 2008        |
+| 0.6.2         | November 28, 2007      |
+| 0.6.1         | November 23, 2007      |
+| 0.6.0         | October 24, 2007       |
 
-Tagged versions prior to 0.8.0 obtained from the SVN repository backup with `svn ls -v ^/tags`.
+Releases prior to 0.8.0 obtained from the archived SVN repository with `svn ls -v ^/tags`.
