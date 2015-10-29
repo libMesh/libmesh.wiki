@@ -1,3 +1,11 @@
 0.9.5 Coming soon!
+
 0.9.4 February 19, 2015
+
 0.9.3 February 14, 2014
+
+0.9.2 September 9, 2013
+
+0.9.1 April 22, 2013
+
+0.9.0 February 6, 2013
