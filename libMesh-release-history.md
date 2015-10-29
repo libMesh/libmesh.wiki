@@ -6,12 +6,12 @@
 | 0.9.2         | September 9, 2013      |
 | 0.9.1         | April 22, 2013         |
 | 0.9.0         | February 6, 2013       |
-| 0.8.0         | November 16, 2012      |
-| 0.7.3         | September 6, 2012      |
-| 0.7.2         | November 10,  2011     |
+| 0.8.0         | November 21, 2012      |
+| 0.7.3         | April 3, 2012          |
+| 0.7.2         | November 10, 2011      |
 | 0.7.1         | April 22, 2011         |
-| 0.7.0         | February, 3 2011       |
-| 0.6.4         | October 29, 2010       |
+| 0.7.0         | October 29, 2010       |
+| 0.6.4         | October 21, 2009       |
 | 0.6.3         | August 18, 2008        |
 | 0.6.2         | November 28, 2007      |
 | 0.6.1         | November 23, 2007      |
