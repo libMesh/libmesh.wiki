@@ -15,7 +15,11 @@
 | 0.6.3         | August 18, 2008        |
 | 0.6.2         | November 28, 2007      |
 | 0.6.1         | November 23, 2007      |
-| 0.6.0         | October 24, 2007       |
+| 0.6.0         | June 4, 2007           |
+| 0.5.0         | June 10, 2005          |
+| 0.4.2         | February 13, 2004      |
+| 0.4.1         | November 18, 2003      |
+| 0.4.0         | June 10, 2003          |
 | 0.3.4         | April 21, 2003         |
 | 0.3.3         | March 23, 2003         |
 | 0.3.2         | February 24, 2003      |
@@ -23,4 +27,7 @@
 | 0.3.0         | February 21, 2003      |
 | 0.2.3         | February 4, 2003       |
 
-Tagged releases prior to 0.8.0 obtained from the archived SVN repository with `svn ls -v ^/tags`.
+Tagged releases prior to 0.8.0 obtained from the archived SVN repository by inspecting:
+```
+svn log file:///path/to/archived/repository/tags/libmesh-x.y.z | less
+```
