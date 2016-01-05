@@ -129,12 +129,12 @@ void foo (int bar, float baz, char bob);
 ```
 
 
-## "for" loops
-* Single-line `for` loops should not use curly braces.
+## "for", "if", "while"
+* Single-line bodies should not use curly braces.
 * One space between the keyword and opening parenthesis.
-* Start curly braces on a new line (similarly for `if` and `while` loops).
+* Start curly braces on a new line.
 * Indent curly brace two spaces. (This indentation pattern reflects the current behavior of [reindent.sh](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh), but it may be changed at some point in the future.)
-* Put spaces after semi-colons in the for-loop declaration.
+* Put spaces after semi-colons in for-loop declaration clauses.
 ```C++
 for (unsigned int i=1; i<=N; ++i)
   {
