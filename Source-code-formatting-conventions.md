@@ -1,8 +1,8 @@
-## General conventions
+The [contrib/bin/reindent.sh script](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh) is provided to automatically control the amount and type of indentation used in libMesh source files.  It isn't perfect, but it's pretty good, and if you run this script on the files you've modified before submitting them, we won't have to run it on them later, artificially changing line ownership statistics.
 
-* Note: The current codebase does not exactly follow all these conventions!  We try to fix things as we come across them in the process of doing other work, but it's very likely a cursory examination will uncover non-compliant code.
+Note: The current codebase does not exactly follow all the conventions below!  We try to fix things as we come across them in the process of doing other work, but it's very likely a cursory examination will uncover non-compliant code.
 
-* The [contrib/bin/reindent.sh script](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh) is provided to automatically control the amount and type of indentation used in libMesh source files.  It isn't perfect, but it's pretty good, and if you run this script on the files you've modified before submitting them, we won't have to run it on them later, artificially changing line ownership statistics.
+## Whitespace/editor
 
 * Tab characters are not allowed in indentation, use only spaces.  Most editors have a way of enforcing this convention, for instance in Emacs, add the following to your .emacs file:
 ```
@@ -20,15 +20,16 @@
 \ No newline at end of file
 ```
 
+## Naming
+
 * Class names begin with a capital letter and use [camelcase](https://en.wikipedia.org/wiki/CamelCase), e.g. `MeshBase`, `FEMFunction`, etc.
 
 * Functions names are lowercase and use underscores to separate the words, e.g. `get_boundary_info()`, `make_node_proc_ids_parallel_consistent()`.
 
 * Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a leading underscore, e.g. `unsigned int _foo;`.
 
-## Specific conventions
 
-### Spacing and indentation
+## Spacing and indentation
 
 * Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
 ```C++
@@ -46,7 +47,7 @@ oss << std::fixed
     << summed_total_time;
 ```
 
-### Function prototypes
+## Function prototypes
 * Template declarations should appear on a separate line.
 * The function parameter list should begin on the same line as the function name.
 * Return type may be on a separate line if desired.
@@ -72,7 +73,7 @@ void foo(int bar, float baz, char bob);
 ```
 
 
-### "for" loops
+## "for" loops
 * Single-line `for` loops should not use curly braces.
 * One space between the keyword and opening parenthesis.
 * Start curly braces on a new line (similarly for `if` and `while` loops).
