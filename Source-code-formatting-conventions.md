@@ -21,16 +21,31 @@
 
 ## Specific conventions
 
+
+
+* Function prototypes
+ - Template declarations should appear on a separate line.
+ - The function parameter list should begin on the same line as the function name.
+ - Return type may be on a separate line if desired.
+ - One space between function name and opening parenthesis, no space after opening parenthesis.
+ - For functions with long parameter lists, use one line per parameter (otherwise all on one line).
+ - Indent each parameter to the beginning of the parameter on previous line.
+```C++
+template<typename OutputShape>
+UniquePtr<FEGenericBase<OutputShape> >
+build_new_fe (const FEGenericBase<OutputShape> * fe,
+              const Point & p,
+              const Real tolerance = TOLERANCE) const;
+```
+
+* No space *after* the opening parenthesis in function prototypes.
+```C++
+void foo( int bar, float baz, char bob ); // NO!
+```
+
 * One space after commas in function parameter lists:
 ```C++
 void foo(int bar, float baz, char bob);
-```
-
-* No space *after* the opening parenthesis in function prototypes. One or more spaces *before* the parenthesis is OK
-```C++
-void foo(int bar, float baz, char bob); // OK
-void foo (int bar, float baz, char bob); // OK
-void foo( int bar, float baz, char bob ); // NO!
 ```
 
 * Indent streaming print statements (if necessary, multiple `<<` operators on a single, short line is also OK) on the stream injection (`<<`) operator:
@@ -49,8 +64,3 @@ unsigned int * px = &x;
 unsigned int & rx = *px;
 ```
 
-* One line per function parameter, indent to beginning of parameter on previous line.
-```C++
-void foo (const std::vector<unsigned int> & vec,
-          const std::set<unsigned int> & set);
-```
