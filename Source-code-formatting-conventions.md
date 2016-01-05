@@ -28,6 +28,24 @@ Note: The current codebase does not exactly follow all the conventions below!  W
 
 * Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a leading underscore, e.g. `unsigned int _foo;`.
 
+## Documentation
+
+* Use Doxygen-style comment blocks, including `\author` and `\date` directives if desired, at the top of classes.  Use C++ style comments for everything else.
+```C++
+/**
+ * This class is ground-breaking.
+ * 
+ * \author Bob
+ * \date 2015
+ */
+class BigBertha
+{
+public:
+  // Constructor.  Breaks ground.
+  BigBertha();
+};
+```
+
 
 ## Spacing and indentation
 
