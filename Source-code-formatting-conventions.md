@@ -21,6 +21,15 @@
 
 ## Specific conventions
 
+* Indent streaming print statements (if necessary, multiple `<<` operators on a single line is also OK) on the stream injection (`<<`) operator:
+```C++
+oss << std::fixed
+    << std::setprecision(4)
+    << std::setw(tot_time_col_width)
+    << std::left
+    << summed_total_time;
+```
+
 * Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
 ```C++
 unsigned int x = 42;
