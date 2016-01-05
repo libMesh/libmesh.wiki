@@ -21,11 +21,11 @@
 
 ## Specific conventions
 
-* Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.
+* Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
 ```C++
-int x = 42;
+unsigned int x = 42;
 unsigned int * px = &x;
-unsigned int & rx = x;
+unsigned int & rx = *px;
 ```
 
 * One line per function parameter, indent to beginning of parameter on previous line.
