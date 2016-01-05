@@ -21,7 +21,19 @@
 
 ## Specific conventions
 
-* Indent streaming print statements (if necessary, multiple `<<` operators on a single line is also OK) on the stream injection (`<<`) operator:
+* One space after commas in function parameter lists:
+```C++
+void foo(int bar, float baz, char bob);
+```
+
+* No space *after* the opening parenthesis in function prototypes. One or more spaces *before* the parenthesis is OK
+```C++
+void foo(int bar, float baz, char bob); // OK
+void foo (int bar, float baz, char bob); // OK
+void foo( int bar, float baz, char bob ); // NO!
+```
+
+* Indent streaming print statements (if necessary, multiple `<<` operators on a single, short line is also OK) on the stream injection (`<<`) operator:
 ```C++
 oss << std::fixed
     << std::setprecision(4)
