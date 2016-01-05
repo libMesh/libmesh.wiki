@@ -114,6 +114,7 @@ void BigBertha::backup()
 * One space between function name and opening parenthesis, no space after opening parenthesis.
 * For functions with long parameter lists, use one line per parameter (otherwise all on one line).
 * Indent each parameter to the beginning of the parameter on previous line.
+* Functions taking no arguments should omit the `void` keyword from the parameter list.
 ```C++
 template<typename OutputShape>
 UniquePtr<FEGenericBase<OutputShape> >
