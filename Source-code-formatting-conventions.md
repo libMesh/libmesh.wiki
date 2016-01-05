@@ -20,6 +20,9 @@ Note: The current codebase does not exactly follow all the conventions below!  W
 \ No newline at end of file
 ```
 
+* There is no maximum (or minimum) allowed line length, but around 125 characters is probably pushing the limits of readability.  Use your best judgement, shorter is not necessarily always better either.
+
+
 ## Naming
 
 * Class names begin with a capital letter and use [camelcase](https://en.wikipedia.org/wiki/CamelCase), e.g. `MeshBase`, `FEMFunction`, etc.
