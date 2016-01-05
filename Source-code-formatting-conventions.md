@@ -84,7 +84,7 @@ public:
 
 * Leave at least three blank lines between function body definitions in .C files.  This makes it easier to see where one function body ends and the next begins at a quick glance.
 ```C++
-void Bertha::drill()
+void BigBertha::drill()
 {
   if (!working)
     backup();
@@ -92,7 +92,7 @@ void Bertha::drill()
 
 
 
-void Bertha::backup()
+void BigBertha::backup()
 {
   libmesh_error();
 }
