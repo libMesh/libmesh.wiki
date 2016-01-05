@@ -22,6 +22,12 @@
 ## Specific conventions
 
 
+* Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
+```C++
+unsigned int x = 42;
+unsigned int * px = &x;
+unsigned int & rx = *px;
+```
 
 * Function prototypes
  - Template declarations should appear on a separate line.
@@ -43,7 +49,7 @@ build_new_fe (const FEGenericBase<OutputShape> * fe,
 void foo( int bar, float baz, char bob ); // NO!
 ```
 
-* One space after commas in function parameter lists:
+* One space after commas in single-line function parameter lists:
 ```C++
 void foo(int bar, float baz, char bob);
 ```
@@ -57,10 +63,15 @@ oss << std::fixed
     << summed_total_time;
 ```
 
-* Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
+* 'for' loops
+ - Single-line `for` loops should not use curly braces.
+ - Start curly braces on a new line (similarly for `if` and `while` loops).
+ - Indent curly brace two spaces. (This indentation pattern reflects the current behavior of [reindent.sh](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh), but it may be changed at some point in the future.)
+ - Put spaces after semi-colons in the for loop declaration.
 ```C++
-unsigned int x = 42;
-unsigned int * px = &x;
-unsigned int & rx = *px;
+for (unsigned int i=1; i<=N; ++i)
+  {
+    sum += i;
+    prod *= i;   
+  }
 ```
-
