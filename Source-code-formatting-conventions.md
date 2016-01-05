@@ -28,6 +28,19 @@ Note: The current codebase does not exactly follow all the conventions below!  W
 
 * Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a leading underscore, e.g. `unsigned int _foo;`.
 
+* All libMesh classes are declared in `namespace libMesh`. Indent zero spaces in namespaces, and two spaces in classes, except for access control (`public`, `protected`, `private`) keywords.
+```C++
+namespace libMesh
+{
+
+class Foo
+{
+public:
+  Foo (unsigned int bar);
+};
+
+}
+```
 
 ## Spacing and indentation
 
