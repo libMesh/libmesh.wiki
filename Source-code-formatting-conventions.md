@@ -141,3 +141,26 @@ for (unsigned int i=1; i<=N; ++i)
     prod *= i;   
   }
 ```
+
+## Debugging
+
+* Employ only one code statement per line of file, i.e.
+```C++
+a = foo();
+b = bar();
+```
+and not:
+```C++
+a = foo(); b = bar();
+```
+
+* Terser code is generally preferred, but not at the expense of debugging flexibility.  Hence, while it may be *possible* to write e.g.:
+```C++
+foo(bar());
+```
+from a debugging standpoint, we would also accept (and encourage!) the following:
+```C++
+b = bar();
+foo(b);
+```
+
