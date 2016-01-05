@@ -21,6 +21,7 @@
 
 ## Specific conventions
 
+### Spacing and indentation
 
 * Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
 ```C++
@@ -29,13 +30,22 @@ unsigned int * px = &x;
 unsigned int & rx = *px;
 ```
 
-* Function prototypes
- - Template declarations should appear on a separate line.
- - The function parameter list should begin on the same line as the function name.
- - Return type may be on a separate line if desired.
- - One space between function name and opening parenthesis, no space after opening parenthesis.
- - For functions with long parameter lists, use one line per parameter (otherwise all on one line).
- - Indent each parameter to the beginning of the parameter on previous line.
+* Indent streaming print statements (for long lines only, multiple `<<` operators on a single, short line is also OK) on the stream injection (`<<`) operator:
+```C++
+oss << std::fixed
+    << std::setprecision(4)
+    << std::setw(tot_time_col_width)
+    << std::left
+    << summed_total_time;
+```
+
+### Function prototypes
+* Template declarations should appear on a separate line.
+* The function parameter list should begin on the same line as the function name.
+* Return type may be on a separate line if desired.
+* One space between function name and opening parenthesis, no space after opening parenthesis.
+* For functions with long parameter lists, use one line per parameter (otherwise all on one line).
+* Indent each parameter to the beginning of the parameter on previous line.
 ```C++
 template<typename OutputShape>
 UniquePtr<FEGenericBase<OutputShape> >
@@ -54,20 +64,13 @@ void foo( int bar, float baz, char bob ); // NO!
 void foo(int bar, float baz, char bob);
 ```
 
-* Indent streaming print statements (if necessary, multiple `<<` operators on a single, short line is also OK) on the stream injection (`<<`) operator:
-```C++
-oss << std::fixed
-    << std::setprecision(4)
-    << std::setw(tot_time_col_width)
-    << std::left
-    << summed_total_time;
-```
 
-* 'for' loops
- - Single-line `for` loops should not use curly braces.
- - Start curly braces on a new line (similarly for `if` and `while` loops).
- - Indent curly brace two spaces. (This indentation pattern reflects the current behavior of [reindent.sh](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh), but it may be changed at some point in the future.)
- - Put spaces after semi-colons in the for loop declaration.
+### "for" loops
+* Single-line `for` loops should not use curly braces.
+* One space between the keyword and opening parenthesis.
+* Start curly braces on a new line (similarly for `if` and `while` loops).
+* Indent curly brace two spaces. (This indentation pattern reflects the current behavior of [reindent.sh](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh), but it may be changed at some point in the future.)
+* Put spaces after semi-colons in the for loop declaration.
 ```C++
 for (unsigned int i=1; i<=N; ++i)
   {
