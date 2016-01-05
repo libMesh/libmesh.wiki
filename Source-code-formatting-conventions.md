@@ -9,7 +9,7 @@ Note: The current codebase does not exactly follow all the conventions below!  W
 (setq-default indent-tabs-mode nil)
 ```
 
-* No trailing whitespace is allowed. Again, most editors have a way of removing trailing whitespace either manually (Emacs: `M-x delete-trailing-whitespace`) or automatically
+* No trailing whitespace is allowed. Again, most editors have a way of removing trailing whitespace either manually (Emacs: `M-x delete-trailing-whitespace`) or automatically, again in Emacs:
 ```lisp
 (add-hook 'c-mode-hook
   (lambda () (add-to-list 'write-file-functions 'delete-trailing-whitespace)))
