@@ -30,7 +30,7 @@ unsigned int * px = &x;
 unsigned int & rx = *px;
 ```
 
-* Indent streaming print statements (for long lines only, multiple `<<` operators on a single, short line is also OK) on the stream injection (`<<`) operator:
+* Indent streaming print statements on the stream injection (`<<`) operator.  (This convention applies to long lines only, multiple `<<` operators on a single, short line is also OK.)
 ```C++
 oss << std::fixed
     << std::setprecision(4)
