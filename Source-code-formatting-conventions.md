@@ -1,5 +1,7 @@
 ## General conventions
 
+* Note: The current codebase does not exactly follow all these conventions!  We try to fix things as we come across them in the process of doing other work, but it's very likely a cursory examination will uncover non-compliant code.
+
 * The [contrib/bin/reindent.sh script](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh) is provided to automatically control the amount and type of indentation used in libMesh source files.  It isn't perfect, but it's pretty good, and if you run this script on the files you've modified before submitting them, we won't have to run it on them later, artificially changing line ownership statistics.
 
 * Tab characters are not allowed in indentation, use only spaces.  Most editors have a way of enforcing this convention, for instance in Emacs, add the following to your .emacs file:
@@ -18,6 +20,11 @@
 \ No newline at end of file
 ```
 
+* Class names begin with a capital letter and use [camelcase](https://en.wikipedia.org/wiki/CamelCase), e.g. `MeshBase`, `FEMFunction`, etc.
+
+* Functions names are lowercase and use underscores to separate the words, e.g. `get_boundary_info()`, ``.
+
+* Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a leading underscore, e.g. `unsigned int _foo;`.
 
 ## Specific conventions
 
@@ -70,7 +77,7 @@ void foo(int bar, float baz, char bob);
 * One space between the keyword and opening parenthesis.
 * Start curly braces on a new line (similarly for `if` and `while` loops).
 * Indent curly brace two spaces. (This indentation pattern reflects the current behavior of [reindent.sh](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh), but it may be changed at some point in the future.)
-* Put spaces after semi-colons in the for loop declaration.
+* Put spaces after semi-colons in the for-loop declaration.
 ```C++
 for (unsigned int i=1; i<=N; ++i)
   {
