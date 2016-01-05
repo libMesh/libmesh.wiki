@@ -4,15 +4,24 @@ Note: The current codebase does not exactly follow all the conventions below!  W
 
 ## Whitespace/editor
 
-* Tab characters are not allowed in indentation, use only spaces.  Most editors have a way of enforcing this convention, for instance in Emacs, add the following to your .emacs file:
+* Tab characters are not allowed in indentation, use only spaces.  Most editors have a way of enforcing this convention.  In Emacs, you add the following to your .emacs file:
 ```
 (setq-default indent-tabs-mode nil)
+```
+In Vim, you can add to .vimrc:
+```
+set expandtab
 ```
 
 * No trailing whitespace is allowed. Again, most editors have a way of removing trailing whitespace either manually (Emacs: `M-x delete-trailing-whitespace`) or automatically, again in Emacs:
 ```lisp
 (add-hook 'c-mode-hook
   (lambda () (add-to-list 'write-file-functions 'delete-trailing-whitespace)))
+```
+Vim has similar options:
+```
+:%s/\s\+$
+autocmd FileType c,cpp autocmd BufWritePre <buffer> :%s/\s\+$//e
 ```
 
 * Every file should end with a single newline.  That is, in the output of `git diff`, you should not see:
@@ -29,7 +38,7 @@ Note: The current codebase does not exactly follow all the conventions below!  W
 
 * Functions names are lowercase and use underscores to separate the words, e.g. `get_boundary_info()`, `make_node_proc_ids_parallel_consistent()`.
 
-* Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a leading underscore, e.g. `unsigned int _foo;`.
+* Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a single leading underscore, e.g. `unsigned int _foo;`.
 
 ## Documentation
 
