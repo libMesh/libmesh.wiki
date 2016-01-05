@@ -1,9 +1,10 @@
 ### Navigation
 
 - [[Home | Home]]
-- [[Adding/removing files|Adding-or-removing-source-files]]
+- [[Add/remove files|Adding-or-removing-source-files]]
+- [[Source Code Formatting Conventions|Source-code-formatting-conventions]]
 - [[Presentations & Publications|Presentations-&-Publications-Archive]]
 - [[Specific Configurations|System-Specific-Notes]]
-- [[Adding a new libmesh example|Adding-a-new-example]]
+- [[Add a new libmesh example|Adding-a-new-example]]
 - [[Create a new libmesh release|How-to-create-a-libmesh-release-on-GitHub]]
 - [[Release history|https://github.com/libMesh/libmesh/wiki/libMesh-release-history]]
