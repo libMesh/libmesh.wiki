@@ -62,11 +62,6 @@ build_new_fe (const FEGenericBase<OutputShape> * fe,
               const Real tolerance = TOLERANCE) const;
 ```
 
-* No space *after* the opening parenthesis in function prototypes.
-```C++
-void foo( int bar, float baz, char bob ); // NO!
-```
-
 * One space after commas in single-line function parameter lists:
 ```C++
 void foo(int bar, float baz, char bob);
