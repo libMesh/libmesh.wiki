@@ -125,7 +125,7 @@ build_new_fe (const FEGenericBase<OutputShape> * fe,
 
 * One space after commas in single-line function parameter lists:
 ```C++
-void foo(int bar, float baz, char bob);
+void foo (int bar, float baz, char bob);
 ```
 
 
