@@ -82,6 +82,21 @@ public:
 }
 ```
 
+* Leave at least three blank lines between function body definitions in .C files.  This makes it easier to see where one function body ends and the next begins at a quick glance.
+```C++
+void Bertha::drill()
+{
+  if (!working)
+    backup();
+}
+
+
+
+void Bertha::backup()
+{
+  libmesh_error();
+}
+``` 
 
 ## Function prototypes
 * Template declarations should appear on a separate line.
