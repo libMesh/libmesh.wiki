@@ -22,7 +22,7 @@
 
 * Class names begin with a capital letter and use [camelcase](https://en.wikipedia.org/wiki/CamelCase), e.g. `MeshBase`, `FEMFunction`, etc.
 
-* Functions names are lowercase and use underscores to separate the words, e.g. `get_boundary_info()`, ``.
+* Functions names are lowercase and use underscores to separate the words, e.g. `get_boundary_info()`, `make_node_proc_ids_parallel_consistent()`.
 
 * Variable names also use the lowercase/underscore convention.  Private and protected members of classes are prefixed with a leading underscore, e.g. `unsigned int _foo;`.
 
