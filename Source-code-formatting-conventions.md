@@ -85,7 +85,9 @@ namespace libMesh
 class Foo
 {
 public:
-  Foo (unsigned int bar);
+  Foo (unsigned int bar) :
+    _bar(bar)
+  {}
 };
 
 }
