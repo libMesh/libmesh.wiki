@@ -14,3 +14,4 @@ Note that the reason for using `` `pwd` `` instead of the simpler `.` is that `P
 ```
 git commit -am"Ran boostrap for the new example."
 ```
+- Add a Table of Contents entry for the new example in [doc/html/src/examples.html](https://github.com/libMesh/libmesh/blob/master/doc/html/src/examples.html).
