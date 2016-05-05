@@ -7,6 +7,11 @@ Steps for making a libmesh release on github:
   git tag -a v0.9.4 -m "tagging v0.9.4"
 ```
 
+* Push this tag to upstream if necessary:
+```
+  git push --tags upstream
+```
+
 * If you are on a Mac, you might not have XZ, but we build three different tarballs (gz, bz2, and xz) so be sure to grab the XZ [binary installer](http://macpkg.sourceforge.net) or [source](http://tukaani.org/xz).
 
 * Run 'make distcheck' from an existing build directory.  This takes a long time, since it creates the tarballs then tests that it can unpack them and run "make dist" in the unpacked directory.
