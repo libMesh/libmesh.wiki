@@ -10,7 +10,7 @@ Steps for making a libmesh release on github:
 * If you are on a Mac, you might not have XZ, but we build three different tarballs (gz, bz2, and xz) so be sure to grab the XZ [binary installer](http://macpkg.sourceforge.net) or [source](http://tukaani.org/xz).
 
 * Run 'make distcheck' from an existing build directory.  This takes a long time, since it creates the tarballs then tests that it can unpack them and run "make dist" in the unpacked directory.
-    - If 'make distcheck' fails mysteriously, it may be due to a combination of the way that tar is invoked by the autotools (--format=ustar) and having a large user id.  You can test this by calling `tar --format-ustar - test_dir` on a test directory with files present, and seeing if there are any error messages.  
+    - If 'make distcheck' fails mysteriously, it may be due to a combination of the way that tar is invoked by the autotools (--format=ustar) and having a large user id.  You can test this by calling `tar --format-ustar -chf - test_dir` on a test directory with files present, and seeing if there are any error messages.  
 
 * Go to [the release page](https://github.com/libMesh/libmesh/releases).
 
