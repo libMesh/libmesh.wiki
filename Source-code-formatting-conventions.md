@@ -42,19 +42,29 @@ autocmd FileType c,cpp autocmd BufWritePre <buffer> :%s/\s\+$//e
 
 ## Documentation
 
-* Use Doxygen-style comment blocks, including `\author` and `\date` directives if desired, at the top of classes.  Use C++ style comments for everything else.
+* Use Doxygen-style comment blocks, including `\author` and `\date` directives if desired, at the top of classes and functions.  Use C++ style comments for everything else.
 ```C++
 /**
  * This class is ground-breaking.
  * 
  * \author Bob
  * \date 2015
+ * \brief A brief description of what this class does.
  */
 class BigBertha
 {
 public:
-  // Constructor.  Breaks ground.
+  /**
+   * Do not simply say "Constructor". Tell what the constructor does.
+   */   
   BigBertha();
+
+  /**
+   * \returns A brief description of the return value starting with a capital letter.
+   *
+   * Additional description of the function, use typewriter font when referring to parameters like \p time.
+   */
+  bool drill(double time);
 };
 ```
 
