@@ -62,7 +62,8 @@ public:
   /**
    * \returns A brief description of the return value starting with a capital letter.
    *
-   * Additional description of the function, use typewriter font when referring to parameters like \p time.
+   * Additional description of the function, use typewriter font when referring
+   * to parameters like \p time.
    */
   bool drill(double time);
 };
