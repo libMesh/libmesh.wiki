@@ -62,6 +62,11 @@ public:
   /**
    * \returns A brief description of the return value starting with a capital letter.
    *
+   * \note A special note that you would like to stand out from the rest of the 
+   * documentation.
+   *
+   * \deprecated If this function is deprecated, briefly describe why.
+   *
    * Additional description of the function, use typewriter font when referring
    * to parameters like \p time.
    */
