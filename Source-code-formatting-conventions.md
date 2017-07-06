@@ -183,3 +183,9 @@ b = bar();
 foo(b);
 ```
 
+## Git commit message format
+Git commit messages should attempt to follow [these formatting guidelines](https://chris.beams.io/posts/git-commit) as closely as possible, and should definitely have:
+1. A short (50 chars or less) subject line.
+1. A blank line following the subject line.
+1. An issue reference number, if applicable.
+
