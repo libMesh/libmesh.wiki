@@ -41,43 +41,41 @@ Vim has similar options:
 ## Documentation
 
 * Use Doxygen-style comment blocks, including `\author` and `\date` directives if desired, at the top of classes and functions.  Use C++ style comments for everything else.
-
   ```C++
-      /**
-       * This class is ground-breaking.
-       *
-       * \author Bob
-       * \date 2015
-       * \brief A brief description of what this class does.
-       */
-      class BigBertha
-      {
-      public:
-        /**
-         * Do not simply say "Constructor". Tell what the constructor does.
-         */
-        BigBertha();
+  /**
+   * This class is ground-breaking.
+   *
+   * \author Bob
+   * \date 2015
+   * \brief A brief description of what this class does.
+   */
+  class BigBertha
+  {
+  public:
+    /**
+     * Do not simply say "Constructor". Tell what the constructor does.
+     */
+    BigBertha();
 
-        /**
-         * \returns A brief description of the return value starting with a capital letter.
-         *
-         * \note A special note that you would like to stand out from the rest of the
-         * documentation.
-         *
-         * \deprecated If this function is deprecated, briefly describe why.
-         *
-         * Additional description of the function, use typewriter font when referring
-         * to parameters like \p time.
-         */
-        bool drill(double time);
-      };
+    /**
+     * \returns A brief description of the return value starting with a capital letter.
+     *
+     * \note A special note that you would like to stand out from the rest of the
+     * documentation.
+     *
+     * \deprecated If this function is deprecated, briefly describe why.
+     *
+     * Additional description of the function, use typewriter font when referring
+     * to parameters like \p time.
+     */
+    bool drill(double time);
+  };
   ```
 
 
 ## Spacing and indentation
 
 * Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
-
   ```C++
   unsigned int x = 42;
   unsigned int * px = &x;
@@ -85,7 +83,6 @@ Vim has similar options:
   ```
 
 * Indent streaming print statements on the stream injection (`<<`) operator.  (This convention applies to long lines only, multiple `<<` operators on a single, short line is also OK.)
-
   ```C++
   oss << std::fixed
       << std::setprecision(4)
@@ -95,36 +92,34 @@ Vim has similar options:
   ```
 
 * All libMesh classes are declared in `namespace libMesh`. Indent zero spaces in namespaces, and two spaces in classes, except for access control (`public`, `protected`, `private`) keywords.
+  ```C++
+  namespace libMesh
+  {
 
-      ```C++
-      namespace libMesh
-      {
+  class Foo
+  {
+  public:
+    Foo (unsigned int bar) :
+      _bar(bar)
+    {}
+  };
 
-      class Foo
-      {
-      public:
-        Foo (unsigned int bar) :
-          _bar(bar)
-        {}
-      };
-
-      }
-      ```
+  }
+  ```
 
 * Leave at least three blank lines between function body definitions in .C files.  This makes it easier to see where one function body ends and the next begins at a quick glance.
+  ```C++
+  void BigBertha::drill()
+  {
+    if (!working)
+      backup();
+  }
 
-      ```C++
-      void BigBertha::drill()
-      {
-        if (!working)
-          backup();
-      }
-
-      void BigBertha::backup()
-      {
-        libmesh_error();
-      }
-      ```
+  void BigBertha::backup()
+  {
+    libmesh_error();
+  }
+  ```
 
 ## Function prototypes
 * Template declarations should appear on a separate line.
@@ -134,20 +129,18 @@ Vim has similar options:
 * For functions with long parameter lists, use one line per parameter (otherwise all on one line).
 * Indent each parameter to the beginning of the parameter on previous line.
 * Functions taking no arguments should omit the `void` keyword from the parameter list.
-
-      ```C++
-      template<typename OutputShape>
-      UniquePtr<FEGenericBase<OutputShape> >
-      build_new_fe (const FEGenericBase<OutputShape> * fe,
-                    const Point & p,
-                    const Real tolerance = TOLERANCE) const;
-      ```
+  ```C++
+  template<typename OutputShape>
+  UniquePtr<FEGenericBase<OutputShape> >
+  build_new_fe (const FEGenericBase<OutputShape> * fe,
+                const Point & p,
+                const Real tolerance = TOLERANCE) const;
+  ```
 
 * One space after commas in single-line function parameter lists:
-
-      ```C++
-      void foo (int bar, float baz, char bob);
-      ```
+  ```C++
+  void foo (int bar, float baz, char bob);
+  ```
 
 
 ## "for", "if", "while"
@@ -158,40 +151,35 @@ Vim has similar options:
   of [reindent.sh](https://github.com/libMesh/libmesh/blob/master/contrib/bin/reindent.sh), but
   it may be changed at some point in the future.)
 * Put spaces after semi-colons in for-loop declaration clauses.
-
-      ```C++
-      for (unsigned int i=1; i<=N; ++i)
-        {
-          sum += i;
-          prod *= i;
-        }
-      ```
+  ```C++
+  for (unsigned int i=1; i<=N; ++i)
+    {
+      sum += i;
+      prod *= i;
+    }
+  ```
 
 ## Debugging
 
 * Employ only one code statement per line of file, i.e.
-
-      ```C++
-      a = foo();
-      b = bar();
-      ```
+  ```C++
+  a = foo();
+  b = bar();
+  ```
   and not:
-
-      ```C++
-      a = foo(); b = bar();
-      ```
+  ```C++
+  a = foo(); b = bar();
+  ```
 
 * Terser code is generally preferred, but not at the expense of debugging flexibility.  Hence, while it may be *possible* to write e.g.:
-
-      ```C++
-      foo(bar());
-      ```
+  ```C++
+  foo(bar());
+  ```
   from a debugging standpoint, we would also accept (and encourage!) the following:
-
-      ```C++
-      b = bar();
-      foo(b);
-      ```
+  ```C++
+  b = bar();
+  foo(b);
+  ```
 
 ## Git commit message format
 Git commit messages should attempt to follow [these formatting guidelines](https://chris.beams.io/posts/git-commit) as closely as possible, and should definitely have:
