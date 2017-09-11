@@ -8,7 +8,7 @@ There are a few "boilerplate" steps required when adding a new example.
 - Add a line to the `AC_CONFIG_FILES` section of top-level `configure.ac` for your new example.
 - Run `./bootstrap` at the top level.
 - Check in the bootstrap changes:
-```
-git commit -am"Ran boostrap for the new example."
-```
+  ```
+  git commit -am"Ran boostrap for the new example."
+  ```
 - Add a Table of Contents entry for the new example in [doc/html/src/examples.html](https://github.com/libMesh/libmesh/blob/master/doc/html/src/examples.html).
