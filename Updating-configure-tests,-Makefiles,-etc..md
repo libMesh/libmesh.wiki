@@ -28,12 +28,17 @@ In order to avoid an explicit dependence on the GNU "autotools" (automake, autoc
    libmesh-specific autotools are in your `PATH`, and send an email/open an issue on GitHub if you require additional help.
 
 
-## Modify/update configure tests
-After following the setup instructions, you can begin editing and writing your own configure test. Most of the libmesh-specific configure tests are in the `m4` directory. The tests themselves are written in a combination of `/bin/sh` and [m4](https://en.wikipedia.org/wiki/M4_(computer_language)), a general-purpose macro processor.
+## Modify/add configure tests
+After following the setup instructions, you can begin editing and writing your own configure tests. Most of the libmesh-specific configure tests are in the `m4` directory. The tests themselves are written in a combination of `/bin/sh` and [m4](https://en.wikipedia.org/wiki/M4_(computer_language)), a general-purpose macro processor.
 
-As with all shell programming, whitespace characters are syntactically important, variables are created in a global namespace, and there is a difference between an unset variable and a variable which is set to the empty string. Coding by copy and paste is usually the best approach for writing new configure tests, but there is also the [autoconf-archive](https://github.com/peti/autoconf-archive) which has many pre-existing scripts for configuring standard software packages that should be preferred if possible.
+As with all shell programming, keep in mind that:
+1. Whitespace characters are syntactically important.
+1. Variables are created in a global namespace.
+1. There is a difference between an unset variable and a variable which is set to the empty string. 
+
+Coding by copy and paste is usually the best approach for writing new configure tests, but there is also the [autoconf-archive](https://github.com/peti/autoconf-archive) which has many pre-existing scripts for configuring standard software packages that should be preferred if possible.
 
 The `m4` files in libmesh are loosely organized into individual tests (`metis.m4`, `petsc.m4`, `glpk.m4`, etc.) and composite test files that individual tests (`libmesh_core_features.m4`, `libmesh_optional_packages.m4`, etc.) The order in which the tests are called is controlled by these composite files and, at the root, `configure.ac` itself. When the results of one test depend on another, it is important to ensure that they are called in the correct order. This can be done by inspecting `configure.ac` and the other composite test files, and by looking at the output of `configure`, but is often a trial-and-error process.
 
 
-
+## Commit your changes
