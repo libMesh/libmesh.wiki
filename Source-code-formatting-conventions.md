@@ -42,7 +42,7 @@ Vim has similar options:
 
 * Use Doxygen-style comment blocks, including `\author` and `\date` directives if desired, at the top of classes and functions.  Use C++ style comments for everything else.
 
-      ```C++
+  ```C++
       /**
        * This class is ground-breaking.
        *
@@ -71,28 +71,28 @@ Vim has similar options:
          */
         bool drill(double time);
       };
-      ```
+  ```
 
 
 ## Spacing and indentation
 
 * Leave one space on either side of the `*` or `&` character in pointer and reference declarations, respectively.  Do *not* leave a space when dereferencing or taking the address of a variable.
 
-      ```C++
-      unsigned int x = 42;
-      unsigned int * px = &x;
-      unsigned int & rx = *px;
-      ```
+  ```C++
+  unsigned int x = 42;
+  unsigned int * px = &x;
+  unsigned int & rx = *px;
+  ```
 
 * Indent streaming print statements on the stream injection (`<<`) operator.  (This convention applies to long lines only, multiple `<<` operators on a single, short line is also OK.)
 
-      ```C++
-      oss << std::fixed
-          << std::setprecision(4)
-          << std::setw(tot_time_col_width)
-          << std::left
-          << summed_total_time;
-      ```
+  ```C++
+  oss << std::fixed
+      << std::setprecision(4)
+      << std::setw(tot_time_col_width)
+      << std::left
+      << summed_total_time;
+  ```
 
 * All libMesh classes are declared in `namespace libMesh`. Indent zero spaces in namespaces, and two spaces in classes, except for access control (`public`, `protected`, `private`) keywords.
 
