@@ -91,7 +91,7 @@ Configure libMesh for this platform.  Make sure that your PETSC_DIR and PETSC_AR
 make -j 8
 make install
 # this next line should probably be in the intel compiler module file!!
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/share/apps/Intel/composer_xe_2011_sp1.7.256/composer_xe_2011_sp1.7.256/tbb/lib/intel64/cc4.1.0_libc2.4_kernel2.6.16.21 
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/share/apps/Intel/composer_xe_2011_sp1.7.256/composer_xe_2011_sp1.7.256/tbb/lib/intel64/cc4.1.0_libc2.4_kernel2.6.16.21
 make -j 8 check LIBMESH_RUN="mpirun -np 2" METHODS="opt"
 ```
 
@@ -131,7 +131,7 @@ Now, test the code:
 
 ```bash
 srun -A nasa-cap -p development -t 01:00:00 -n16 --pty /bin/bash -l
-export LD_LIBRARY_PATH=$TACC_TRILINOS_LIB:$LD_LIBRARY_PATH 
+export LD_LIBRARY_PATH=$TACC_TRILINOS_LIB:$LD_LIBRARY_PATH
 ibrun example-opt -d 3 -n 50
 ibrun example-opt -d 3 -n 50 --use-trilinos
 ```
@@ -191,7 +191,7 @@ mkdir -p codes/petsc
 cd codes/petsc
 
 wget http://ftp.mcs.anl.gov/pub/petsc/release-snapshots/petsc-lite-3.3-p7.tar.gz
-tar zxf petsc-lite-3.3-p7.tar.gz 
+tar zxf petsc-lite-3.3-p7.tar.gz
 mv petsc-3.3-p7 3.3-p7
 cd 3.3-p7
 export PETSC_DIR=`pwd`

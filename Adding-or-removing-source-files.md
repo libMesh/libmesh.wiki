@@ -16,15 +16,15 @@ To update the list of source and header files, run these commands:
     cd include && ./rebuild_include_HEADERS.sh
     cd ..
     cd src && ./rebuild_libmesh_SOURCES.sh
-    cd .. 
+    cd ..
     cd include/libmesh && ./rebuild_makefile.sh
     cd -
     git commit -am"Update Makefile.am files."
-    ./bootstrap 
+    ./bootstrap
     git commit -am"Run bootstrap."
 
-Note that `include/libmesh/rebuild_makefile.sh` uses `/bin/sh`, which might produce undesirable artifacts on some systems (e.g., `-n` in place of newline characters).  If that happens, you might notice a large diff in `Makefile.am` related to `BUILT_SOURCES`.  In that case use 
-``` 
+Note that `include/libmesh/rebuild_makefile.sh` uses `/bin/sh`, which might produce undesirable artifacts on some systems (e.g., `-n` in place of newline characters).  If that happens, you might notice a large diff in `Makefile.am` related to `BUILT_SOURCES`.  In that case use
+```
 bash ./rebuild_makefile.sh
 ```
 in the above.

@@ -37,16 +37,16 @@ Please check out the [full list](http://libmesh.github.io/publications.html) of 
 ### Update the website version
 
 - Copy the publications.html file over
-      
+
       cp $LIBMESH_ROOT/build/doc/html/publications.html ~/projects/libMesh.github.io/publications.html
 
 - You can verify that it looks OK by examining the local version:
-      
+
       cd ~/projects/libMesh.github.io
       open index.html
 
 - Commit and push to GitHub to update the live version
-      
+
       cd ~/projects/libMesh.github.io
       git commit -a -m"Updating the publications page manually."
       git push origin master
