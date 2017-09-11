@@ -42,3 +42,12 @@ The `m4` files in libmesh are loosely organized into individual tests (`metis.m4
 
 
 ## Commit your changes
+Once you have written (and tested, by running `configure` multiple times and confirming that the new option is correctly supported) it is time to commit your changes.
+We prefer to add human- and machine-generated changes in separate commits to ease the process of reviewing those changes. Generally speaking, the only files that should
+contain human-generated changes are `Makefile.am`, `configure.ac`, and the various files in the `m4` directory. The machine-generated changes will be generally located
+in the `configure`, `aclocal.m4`, and the many `Makefile.in` files. We generally commit all the changes to machine-generated files with the command
+```
+git commit -a -m"Run bootstrap."
+```
+Note: you will likely require more than one attempt before all the m4 changes are correct. We recommend squashing all your bootstrap commits into a single commit before
+creating a PR, although this is not necessary, and not always preferred, in all situations.
