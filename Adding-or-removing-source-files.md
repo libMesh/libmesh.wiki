@@ -1,18 +1,7 @@
 When adding or removing .h or .C files in libMesh, use the following procedure.
 
 ## `autotools`
-Use libMesh-bundled autotools when generating *.in files from *.am files (below).
-That way the diff to *.in files will be minimal.  Why? The diff can differ in size substantially depending on the autotools version.  libMesh comes with *.in files generated with its bundled autotools, so if you are using your own (e.g., system-wide autotools) to generate the new *.in files, the diff may be huge. 
-To set up libMesh-bundled autotools (assuming `LIBMESH_SRC` is set correctly):
-
-	cd $LIBMESH_SRC
-	./bootstrap --build-autotools 
-
-To consistently use these tools, either permanently or temporarily modify your PATH to add `contrib/autotools/bin`.
-
-	PATH=$LIBMESH_SRC/contrib/autotools/bin:$PATH.  
-
-Note that `PATH` does _not_ play too well with relative pathnames.
+First, you must follow the instructions for [[setting up the libmesh-specific autotools|Updating-configure-tests,-Makefiles,-etc.]].
 
 ## Directories
 If new components (i.e., new subdirectories) were added to the source/header directories, update the shell scripts that detect the new source/header files by editing 
