@@ -1,6 +1,6 @@
 There are a few "boilerplate" steps required when adding a new example.
 
-- Set up the GNU autotools by [[following these instructions|Updating-configure-tests,-Makefiles,-etc.]].
+- Set up the libmesh-specific GNU autotools by [[following these instructions|Updating-configure-tests,-Makefiles,-etc.]].
 - Choose a category which fits your example (adaptivity, adjoints, etc), create a new directory, and add the necessary source and header files.
 - Copy a Makefile.am from one of the other examples (e.g. examples/adjoints/adjoints_ex1/Makefile.am) to your new example.  Fill in the `install_dir`, `data`, and `CLEANFILES` variables with values relevant to your example. 
 - Copy over a `run.sh` from one of the other examples (e.g. examples/adjoints/adjoints_ex1/run.sh) and update the `example_name` and `example_dir` variables appropriately.
