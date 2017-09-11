@@ -1,7 +1,7 @@
 ## Introduction
 In order to avoid an explicit dependence on the GNU "autotools" (automake, autoconf, libtool, and friends) packages, we have elected to *commit* build system files, such as `configure`, `Makefile.in`, etc. to the repository. This has the nice end result of allowing libmesh to be easily built on operating systems (like MacOS) that don't come with these tools installed by default, but it also requires a bit more effort/understanding of the build system to be able to update said configuration files.
 
-## Setup
+## Set up the libmesh-specific autotools
 1. Before editing `configure.ac` or any of the `m4` files, you will first need to ensure that you are using the *same* 
    version of the autotools that was used to generate the current versions of all the build files. (Unless you are actually 
    upgrading the versions of automake/autconf/libtool etc., in which case you can disregard this section.) The libmesh 
