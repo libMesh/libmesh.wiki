@@ -22,7 +22,7 @@ Please check out the [full list](http://libmesh.github.io/publications.html) of 
 
 - Commit publications.html in the main libmesh repo.
 
-      git ci -a -m"Regenerate publications webpage."
+      git commit -a -m"Regenerate publications webpage."
 
 - Add the header and footer.  (This will also run configure if necessary):
 
