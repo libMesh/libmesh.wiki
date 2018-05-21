@@ -31,6 +31,7 @@ Coding by copy and paste is usually the quickest approach for writing new config
 
 The `m4` files in libmesh are loosely organized into individual tests (`metis.m4`, `petsc.m4`, `glpk.m4`, etc.) and composite test files that call individual tests (`libmesh_core_features.m4`, `libmesh_optional_packages.m4`, etc.). The order in which the tests are called is controlled by these composite files and, at the repository root, `configure.ac` itself. When the results of one test depend on another, it is important to ensure that they are called in the correct order. This can be done by inspecting `configure.ac` and the other composite test files, and by looking at the output of `configure`, but is often a trial-and-error process.
 
+We strongly recommend using standard [Autoconf Macros](https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.69/html_node/Common-Shell-Constructs.html) such as `AS_IF`, `AS_CASE`, and `AS_ECHO` when writing configure tests, rather than writing shell code directly, since the former approach is guaranteed to be portable. Furthermore, if you use an editor which matches opening and closing parentheses such as emacs, deeply nested Autoconf Macros are easier to maintain than the `if/then/fi` syntax used by POSIX shells.
 
 ## Commit your changes
 Once you have written (and tested, by running `configure` multiple times and confirming that the new option is correctly supported) it is time to commit your changes.
