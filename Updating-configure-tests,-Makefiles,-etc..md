@@ -38,7 +38,7 @@ As with all shell programming, keep in mind that:
 
 Coding by copy and paste is usually the quickest approach for writing new configure tests, but there is also the [autoconf-archive](https://github.com/peti/autoconf-archive) which has many pre-existing scripts for configuring standard software packages that should be preferred if possible.
 
-The `m4` files in libmesh are loosely organized into individual tests (`metis.m4`, `petsc.m4`, `glpk.m4`, etc.) and composite test files that individual tests (`libmesh_core_features.m4`, `libmesh_optional_packages.m4`, etc.) The order in which the tests are called is controlled by these composite files and, at the root, `configure.ac` itself. When the results of one test depend on another, it is important to ensure that they are called in the correct order. This can be done by inspecting `configure.ac` and the other composite test files, and by looking at the output of `configure`, but is often a trial-and-error process.
+The `m4` files in libmesh are loosely organized into individual tests (`metis.m4`, `petsc.m4`, `glpk.m4`, etc.) and composite test files that call individual tests (`libmesh_core_features.m4`, `libmesh_optional_packages.m4`, etc.). The order in which the tests are called is controlled by these composite files and, at the repository root, `configure.ac` itself. When the results of one test depend on another, it is important to ensure that they are called in the correct order. This can be done by inspecting `configure.ac` and the other composite test files, and by looking at the output of `configure`, but is often a trial-and-error process.
 
 
 ## Commit your changes
