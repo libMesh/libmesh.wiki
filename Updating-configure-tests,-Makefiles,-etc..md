@@ -33,6 +33,17 @@ The `m4` files in libmesh are loosely organized into individual tests (`metis.m4
 
 We strongly recommend using standard [Autoconf Macros](https://www.gnu.org/savannah-checkouts/gnu/autoconf/manual/autoconf-2.69/html_node/Common-Shell-Constructs.html) such as `AS_IF`, `AS_CASE`, and `AS_ECHO` when writing configure tests, rather than writing shell code directly, since the former approach is guaranteed to be portable. Furthermore, if you use an editor which matches opening and closing parentheses such as emacs, deeply nested Autoconf Macros are easier to maintain than the `if/then/fi` syntax used by POSIX shells.
 
+When writing if-tests in m4 files, prefer `&&` and `||` syntax to the `-a` and `-o` syntax for the reasons listed in [this article](http://pubs.opengroup.org/onlinepubs/9699919799/utilities/test.html). Also use the standard method for guarding against empty variables being used in string comparisons, i.e.
+```
+AS_IF([( test "x$var1" == "xyes" && test "x$var2" == "xyes" ) || test "x$var3" == "xno"],
+      [enablefeature=yes])
+```
+Note that the parentheses around the `&&` comparison are required because `&&` and `||` otherwise have the same precedence in the shell. For non-compound logical comparisons, extra parentheses should *not* be used:
+```
+AS_IF([test "x$var1" == "xyes"],
+      [enablefeature=yes])
+```
+
 ## Commit your changes
 Once you have written (and tested, by running `configure` multiple times and confirming that the new option is correctly supported) it is time to commit your changes.
 We prefer to add human- and machine-generated changes in separate commits to ease the process of reviewing those changes. Generally speaking, the only files that should
