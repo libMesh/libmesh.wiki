@@ -1,6 +1,6 @@
 | Version       | Date                   |
 | ------------- | ---------------------- |
-| 1.4.0         | Branch started February 9, 2019        |
+| 1.4.0-rc1     | February 19, 2019      |
 | 1.3.1         | October 8, 2018        |
 | 1.3.0         | April 9, 2018          |
 | 1.2.1         | July 25, 2017          |
