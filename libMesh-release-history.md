@@ -1,6 +1,6 @@
 | Version       | Date                   |
 | ------------- | ---------------------- |
-| 1.5.0         | October 18, 2019       |
+| &#x2714; 1.5.0         | October 18, 2019       |
 | 1.4.1         | May 2, 2019            |
 | 1.4.0         | March 11, 2019         |
 | 1.3.1         | October 8, 2018        |
@@ -36,7 +36,5 @@
 | 0.3.0         | February 21, 2003      |
 | 0.2.3         | February 4, 2003       |
 
-Tagged releases prior to 0.8.0 obtained from the archived SVN repository by inspecting:
-```
-svn log file:///path/to/archived/repository/tags/libmesh-x.y.z | less
-```
+
+&#x2714; = Latest Release
