@@ -12,12 +12,12 @@ There are a few "boilerplate" steps required when adding a new example.
   git commit -am"Ran boostrap for the new example."
   ```
 - Add a Table of Contents entry for the new example in [doc/html/src/examples.html](https://github.com/libMesh/libmesh/blob/master/doc/html/src/examples.html).
-- Generate html-formatted output for the example, 
+- In a working libMesh build directory, generate an html-formatted landing page for the example, which will include its output. (In the steps below, replace the "category" string and example number to match your specific case.)
   ```
   cd $LIBMESH_ROOT/build/examples/category/category_ex1
   make category_ex1.html
   ```
-- Inspect `category_ex1.html` and remove any performance logging or other user-specific output, since this is not necessary for documentation. Also, the `make run` target for many examples runs the example multiple times, so it is not necessary to retain _all_ of the example output, just enough to give a flavor of what the example does. 
+- Inspect `category_ex1.html` and remove any performance logging or other user-specific output; these details are not necessary for documentation purposes. Also, the `make run` target for many examples runs the example multiple times, so it is not necessary to retain _all_ of the example output, just enough to give a flavor of what the example does. 
 - Move the generated `category_ex1.html` file to the documentation directory and check it in:
   ```
   mv category_ex1.html $LIBMESH_ROOT/doc/html/examples
