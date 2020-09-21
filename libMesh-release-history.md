@@ -1,5 +1,6 @@
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
+| 1.6.0                                                                     | Branch started Sept. 21, 2020 |
 | &#x2714; [1.5.1](https://github.com/libMesh/libmesh/releases/tag/v1.5.1)  | November 21, 2019      |
 | [1.5.0](https://github.com/libMesh/libmesh/releases/tag/v1.5.0)           | October 18, 2019       |
 | [1.4.1](https://github.com/libMesh/libmesh/releases/tag/v1.4.1)           | May 2, 2019            |
