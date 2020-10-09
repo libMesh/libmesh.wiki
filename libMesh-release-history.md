@@ -1,6 +1,6 @@
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
-| [1.6.0-rc1](https://github.com/libMesh/libmesh/releases/tag/v1.6.0-rc1)   | September 28, 2020 |
+| [1.6.0-rc2](https://github.com/libMesh/libmesh/releases/tag/v1.6.0-rc2)   | October 6, 2020 |
 | &#x2714; [1.5.1](https://github.com/libMesh/libmesh/releases/tag/v1.5.1)  | November 21, 2019      |
 | [1.5.0](https://github.com/libMesh/libmesh/releases/tag/v1.5.0)           | October 18, 2019       |
 | [1.4.1](https://github.com/libMesh/libmesh/releases/tag/v1.4.1)           | May 2, 2019            |
