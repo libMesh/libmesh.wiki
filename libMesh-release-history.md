@@ -19,6 +19,8 @@ The tagged versions of libMesh are summarized below. Please note:
 | [1.5.2](https://github.com/libMesh/libmesh/releases/tag/v1.5.2)           | October 12, 2020       |
 | [1.5.1](https://github.com/libMesh/libmesh/releases/tag/v1.5.1)           | November 21, 2019      |
 | [1.5.0](https://github.com/libMesh/libmesh/releases/tag/v1.5.0)           | October 18, 2019       |
+| [1.5.0-rc2](https://github.com/libMesh/libmesh/releases/tag/v1.5.0-rc2)   | October 10, 2019       |
+| [1.5.0-rc1](https://github.com/libMesh/libmesh/releases/tag/v1.5.0-rc1)   | September 26, 2019     |
 
 &nbsp;
 
@@ -28,6 +30,9 @@ The tagged versions of libMesh are summarized below. Please note:
 | [1.4.2](https://github.com/libMesh/libmesh/releases/tag/v1.4.2)           | October 12, 2020       |
 | [1.4.1](https://github.com/libMesh/libmesh/releases/tag/v1.4.1)           | May 2, 2019            |
 | [1.4.0](https://github.com/libMesh/libmesh/releases/tag/v1.4.0)           | March 11, 2019         |
+| [1.4.0-rc3](https://github.com/libMesh/libmesh/releases/tag/v1.4.0-rc3)   | February 28, 2019      |
+| [1.4.0-rc2](https://github.com/libMesh/libmesh/releases/tag/v1.4.0-rc2)   | February 21, 2019      |
+| [1.4.0-rc1](https://github.com/libMesh/libmesh/releases/tag/v1.4.0-rc1)   | February 19, 2019      |
 
 &nbsp;
 
