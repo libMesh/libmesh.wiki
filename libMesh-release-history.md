@@ -5,7 +5,7 @@ The tagged versions of libMesh are summarized below. Please note:
 * Historical releases are no longer actively maintained, but tar archives for the linked versions shown remain available.
 * The &#x2714; symbol indicates the Latest Stable Release.
 
-### 1.6 Series
+### 1.6 Series (2020)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | &#x2714; [1.6.0](https://github.com/libMesh/libmesh/releases/tag/v1.6.0)  | October 22, 2020       |
@@ -15,7 +15,7 @@ The tagged versions of libMesh are summarized below. Please note:
 
 &nbsp;
 
-### 1.5 Series
+### 1.5 Series (2019)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | [1.5.3](https://github.com/libMesh/libmesh/releases/tag/v1.5.3)           | October 12, 2020       |
@@ -27,7 +27,7 @@ The tagged versions of libMesh are summarized below. Please note:
 
 &nbsp;
 
-### 1.4 Series
+### 1.4 Series (2019)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | [1.4.2](https://github.com/libMesh/libmesh/releases/tag/v1.4.2)           | October 12, 2020       |
@@ -39,7 +39,7 @@ The tagged versions of libMesh are summarized below. Please note:
 
 &nbsp;
 
-### 1.3 Series
+### 1.3 Series (2018)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | [1.3.1](https://github.com/libMesh/libmesh/releases/tag/v1.3.1)           | October 8, 2018        |
@@ -49,7 +49,7 @@ The tagged versions of libMesh are summarized below. Please note:
 
 &nbsp;
 
-### 1.2 Series
+### 1.2 Series (2017)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | [1.2.1](https://github.com/libMesh/libmesh/releases/tag/v1.2.1)           | July 25, 2017          |
@@ -59,7 +59,7 @@ The tagged versions of libMesh are summarized below. Please note:
 
 &nbsp;
 
-### 1.1 Series
+### 1.1 Series (2016)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | [1.1.0](https://github.com/libMesh/libmesh/releases/tag/v1.1.0)           | December 5, 2016       |
@@ -68,7 +68,7 @@ The tagged versions of libMesh are summarized below. Please note:
 
 &nbsp;
 
-### 1.0 Series
+### 1.0 Series (2016)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
 | [1.0.0](https://github.com/libMesh/libmesh/releases/tag/v1.0.0)           | June 28, 2016          |
