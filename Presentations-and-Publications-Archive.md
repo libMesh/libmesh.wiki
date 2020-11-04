@@ -14,7 +14,7 @@ Please use the following reference if you publish any kind of scholarly work usi
 }
 ```
 
-The of publications by people using LibMesh can be seen on our [website](http://libmesh.github.io/publications.html).
+The full list of publications by people using LibMesh can be seen on our [website](http://libmesh.github.io/publications.html).
 
 ![Number of papers by people using libMesh each year](http://libmesh.github.io/images/libmesh_citations.png)
 ![Cumulative publications by month for select years](http://libmesh.github.io/images/libmesh_citations_monthly.png)
