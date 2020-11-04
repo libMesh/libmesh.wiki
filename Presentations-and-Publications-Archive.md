@@ -1,6 +1,8 @@
 # Publications
 Please check out the [full list](http://libmesh.github.io/publications.html) of publications (journal articles, conference papers, technical reports, etc.) by people using LibMesh.
 
+![Number of papers by people using libMesh each year](http://libmesh.github.io/images/libmesh_citations.png)
+![Cumulative publications by month for select years](http://libmesh.github.io/images/libmesh_citations_monthly.png)
 
 # Updating publications.html (Developer Instructions)
 
