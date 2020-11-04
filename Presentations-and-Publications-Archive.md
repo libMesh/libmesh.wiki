@@ -1,5 +1,20 @@
 # Publications
-Please check out the [full list](http://libmesh.github.io/publications.html) of publications (journal articles, conference papers, technical reports, etc.) by people using LibMesh.
+
+Please use the following reference if you publish any kind of scholarly work using libMesh:
+```
+@article{libMeshPaper,
+  author = {Benjamin S. Kirk and John W. Peterson and Roy H. Stogner and Graham F. Carey},
+  title = {{\texttt{libMesh}: A C++ Library for Parallel Adaptive Mesh Refinement/Coarsening Simulations}},
+  journal = {Engineering with Computers},
+  volume = 22,
+  number = {3--4},
+  pages = {237--254},
+  year = 2006,
+  note = {\url{https://doi.org/10.1007/s00366-006-0049-3}}
+}
+```
+
+The of publications by people using LibMesh can be seen on our [website](http://libmesh.github.io/publications.html).
 
 ![Number of papers by people using libMesh each year](http://libmesh.github.io/images/libmesh_citations.png)
 ![Cumulative publications by month for select years](http://libmesh.github.io/images/libmesh_citations_monthly.png)
