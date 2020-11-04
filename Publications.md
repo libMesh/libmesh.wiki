@@ -12,7 +12,7 @@ Please use the following reference if you publish any kind of scholarly work usi
 }
 ```
 
-The full list of publications by people using LibMesh can be seen on our [website](http://libmesh.github.io/publications.html).
+The full list of publications by people using LibMesh can be seen on our [website](http://libmesh.github.io/publications.html), and is updated periodically. The raw bibtex files for each year can also be obtained directly from the [libMesh git repository](https://github.com/libMesh/libmesh/tree/master/doc/citations).
 
 ![Number of papers by people using libMesh each year](http://libmesh.github.io/images/libmesh_citations.png)
 
