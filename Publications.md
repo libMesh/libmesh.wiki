@@ -1,5 +1,3 @@
-# Publications
-
 Please use the following reference if you publish any kind of scholarly work using libMesh:
 ```
 @article{libMeshPaper,
