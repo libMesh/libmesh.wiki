@@ -30,6 +30,7 @@ Please check out the [full list](http://libmesh.github.io/publications.html) of 
       make publications.html
 
 - Check the diffs (make sure the header/footer is unchanged):
+      
       git diff ~/projects/libMesh.github.io/publications.html publications.html
 
 
