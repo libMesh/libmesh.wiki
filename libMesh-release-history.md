@@ -5,6 +5,13 @@ The tagged versions of libMesh are summarized below. Please note:
 * Historical releases are no longer actively maintained, but tar archives for the linked versions shown remain available.
 * The &#x2714; symbol indicates the Latest Stable Release.
 
+### 1.7 Series (2021)
+| Version                                                                   | Date                   |
+| ------------------------------------------------------------------------- | ---------------------- |
+| 1.7.0 branch started                                                      | September 17, 2021     |
+
+&nbsp;
+
 ### 1.6 Series (2020)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
