@@ -18,7 +18,7 @@ The tagged versions of libMesh are summarized below. Please note:
 ### 1.6 Series (2020)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
-| &#x2714; [1.6.2](https://github.com/libMesh/libmesh/releases/tag/v1.6.2)  | August 2, 2021         |
+| [1.6.2](https://github.com/libMesh/libmesh/releases/tag/v1.6.2)  | August 2, 2021         |
 | [1.6.1](https://github.com/libMesh/libmesh/releases/tag/v1.6.1)           | February 9, 2021       |
 | [1.6.0](https://github.com/libMesh/libmesh/releases/tag/v1.6.0)           | October 22, 2020       |
 | [1.6.0-rc3](https://github.com/libMesh/libmesh/releases/tag/v1.6.0-rc3)   | October 12, 2020       |
