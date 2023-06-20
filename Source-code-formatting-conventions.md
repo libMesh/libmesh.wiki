@@ -131,7 +131,7 @@ Vim has similar options:
 * Functions taking no arguments should omit the `void` keyword from the parameter list.
   ```C++
   template<typename OutputShape>
-  UniquePtr<FEGenericBase<OutputShape> >
+  std::unique_ptr<FEGenericBase<OutputShape>>
   build_new_fe (const FEGenericBase<OutputShape> * fe,
                 const Point & p,
                 const Real tolerance = TOLERANCE) const;
