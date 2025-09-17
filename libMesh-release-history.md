@@ -5,6 +5,11 @@ The tagged versions of libMesh are summarized below. Please note:
 * Historical releases are no longer actively maintained, but tar archives for the linked versions shown remain available.
 * The &#x2714; symbol indicates the Latest Stable Release.
 
+### 1.9 Series (2025)
+| Version                                                                   | Date                   |
+| ------------------------------------------------------------------------- | ---------------------- |
+| [1.9.0-rc1](https://github.com/libMesh/libmesh/releases/tag/v1.9.0-rc1)   | September 17, 2025     |
+
 ### 1.8 Series (2024)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
