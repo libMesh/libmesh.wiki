@@ -13,7 +13,8 @@ The tagged versions of libMesh are summarized below. Please note:
 ### 1.8 Series (2024)
 | Version                                                                   | Date                   |
 | ------------------------------------------------------------------------- | ---------------------- |
-| &#x2714; [1.8.3](https://github.com/libMesh/libmesh/releases/tag/v1.8.3)  | September 17, 2025     |
+| &#x2714; [1.8.4](https://github.com/libMesh/libmesh/releases/tag/v1.8.4)  | October 6, 2025        |
+| [1.8.3](https://github.com/libMesh/libmesh/releases/tag/v1.8.3)           | September 17, 2025     |
 | [1.8.2](https://github.com/libMesh/libmesh/releases/tag/v1.8.2)           | September 16, 2025     |
 | [1.8.1](https://github.com/libMesh/libmesh/releases/tag/v1.8.1)           | April 14, 2025         |
 | [1.8.0](https://github.com/libMesh/libmesh/releases/tag/v1.8.0)           | February 20, 2025      |
